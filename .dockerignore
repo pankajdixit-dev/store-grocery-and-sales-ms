@@ -1,0 +1,7 @@
+.git
+.gitignore
+sales/
+*.original
+node_modules/
+.vscode/
+.idea/

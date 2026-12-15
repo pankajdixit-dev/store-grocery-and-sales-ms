@@ -1,0 +1,8 @@
+node_modules
+bower_components
+sales/
+import_aiven.js
+aiven_vars.txt
+.DS_Store
+Thumbs.db
+.env
